@@ -27,7 +27,7 @@ PingBot automatically generates interactive Swagger UI documentation.
 ## Local Setup
 1. Clone the repository:
  ```
- git clone https://github.com/Phoenix1504e/pingbot.gitcd pingbot
+git clone https://github.com/Phoenix1504e/pingbot.git pingbotcd pingbot
  ```
 
 3. Create and activate a virtual environment:
