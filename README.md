@@ -34,7 +34,7 @@ git clone https://github.com/Phoenix1504e/pingbot.git pingbotcd pingbot
 - Windows:
 ```bash
 python -m venv env
-env\Scripts\activate
+./env\Scripts\activate
 ```
 - Linux/Mac
 ```
